@@ -1,0 +1,12 @@
+# Virtual enviornment
+.venv/
+
+# Python bytecode cache
+__pycache__/
+
+# Pytest cache
+.pytest_cache/
+
+# Mac OS temp files
+.DS_store
+
