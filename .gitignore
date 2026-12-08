@@ -10,3 +10,5 @@ __pycache__/
 # Mac OS temp files
 .DS_store
 
+# Code Runner temporary files
+tempCodeRunnerFile.*
